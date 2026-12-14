@@ -18,6 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Poppins:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="i18n.js"></script>
+<script src="sites.js"></script>
 <style>
 :root{
   --void:#06070C; --deep:#0C0E17; --panel:#121524; --line:rgba(220,230,255,.12); --line-2:rgba(220,230,255,.22);
@@ -443,6 +444,65 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   .lang-sel{padding:4px 20px 4px 7px;background-position:right 6px center}
 }
 @media (max-width:360px){ .nav .wrap{padding:0 14px} }
+/* ---------- sites ---------- */
+.st-h{font-family:var(--hud);font-size:clamp(22px,2.2vw,30px);font-weight:700;letter-spacing:.02em;margin:0 0 20px}
+.st-work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-bottom:96px}
+.st-card{display:flex;flex-direction:column;border:1px solid var(--line);background:var(--deep);text-decoration:none;color:inherit;transition:border-color .2s,transform .3s cubic-bezier(.2,.8,.2,1)}
+.st-card:hover{border-color:var(--hope);transform:translateY(-3px)}
+.st-bar{display:flex;align-items:center;gap:7px;padding:9px 12px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:12px;color:var(--faint)}
+.st-bar i{width:9px;height:9px;border-radius:50%;background:var(--faint);opacity:.6}
+.st-bar span{margin-left:8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.st-shot{aspect-ratio:16/10;overflow:hidden;background:var(--panel)}
+.st-shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.st-card:hover .st-shot img{transform:scale(1.03)}
+.st-info{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.st-tag{font-family:var(--hud);font-size:12.5px;letter-spacing:.08em;color:var(--hope);text-transform:uppercase}
+.st-info h3{font-family:var(--hud);font-size:24px;line-height:1.1;margin:0}
+.st-info p{font-size:15.5px;color:var(--dim);margin:0;line-height:1.5}
+.st-go{margin-top:auto;padding-top:10px;font-family:var(--hud);font-size:14px;letter-spacing:.05em;color:var(--ink)}
+.st-card:hover .st-go{color:var(--hope)}
+.st-tabs{display:inline-flex;border:1px solid var(--line-2);margin:4px 0 26px}
+.st-tabs button{background:transparent;border:0;border-right:1px solid var(--line-2);color:var(--dim);font-family:var(--hud);font-size:15px;letter-spacing:.05em;padding:10px 20px;cursor:pointer}
+.st-tabs button:last-child{border-right:0}
+.st-tabs button:hover{color:var(--ink)}
+.st-tabs button[aria-selected="true"]{background:var(--ink);color:var(--void)}
+.st-lead{color:var(--dim);max-width:72ch;margin:0 0 24px;font-size:16.5px}
+.st-plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.st-plan{border:1px solid var(--line);background:var(--deep);padding:24px 22px;display:flex;flex-direction:column}
+.st-plan:nth-child(2){border-color:var(--line-2)}
+.st-plan h3{font-family:var(--hud);font-size:22px;margin:0 0 6px;line-height:1.15}
+.st-who{color:var(--dim);font-size:14.5px;line-height:1.45;margin:0 0 16px;min-height:2.9em}
+.st-price{font-family:var(--hud);font-weight:700;font-size:clamp(30px,2.8vw,38px);line-height:1;margin:0 0 18px;color:var(--hope)}
+.st-plan dl{margin:0 0 22px;display:grid;gap:10px}
+.st-plan dl div{border-top:1px solid var(--line);padding-top:10px}
+.st-plan dt{font-family:var(--mono);font-size:11.5px;color:var(--faint);text-transform:uppercase;letter-spacing:.06em}
+.st-plan dd{margin:2px 0 0;font-size:15px;line-height:1.45}
+.st-plan .btn{margin-top:auto;justify-content:center}
+.st-foot{margin:20px 0 0;color:var(--dim);font-size:15.5px}
+.st-foot b{color:var(--ink);font-weight:600}
+.st-more{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;margin-top:80px}
+.st-table{width:100%;border-collapse:collapse;font-size:15.5px}
+.st-table th{text-align:left;font-family:var(--mono);font-size:11.5px;font-weight:400;color:var(--faint);text-transform:uppercase;letter-spacing:.06em;padding:0 12px 10px 0;border-bottom:1px solid var(--line-2)}
+.st-table td{padding:11px 12px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.st-table td:last-child{color:var(--hope);white-space:nowrap;padding-right:0}
+.st-care{display:grid;gap:12px}
+.st-care div{border:1px solid var(--line);background:var(--deep);padding:16px 18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px}
+.st-care b{font-family:var(--hud);font-size:18px}
+.st-care strong{font-family:var(--hud);color:var(--hope);font-size:18px;white-space:nowrap}
+.st-care strong small{font-size:13px;color:var(--dim);font-weight:400}
+.st-care span{grid-column:1/-1;color:var(--dim);font-size:14.5px;line-height:1.45}
+.st-note{color:var(--faint);font-size:14px;margin:12px 0 0}
+.st-lists{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:64px}
+.st-lists ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.st-lists li{position:relative;padding-left:20px;color:var(--dim);font-size:15.5px;line-height:1.5}
+.st-lists li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:2px;background:var(--hope)}
+.st-cta{margin-top:80px;border:1px solid var(--line-2);background:radial-gradient(60% 120% at 90% 0%,rgba(124,245,228,.10),transparent 70%),var(--deep);padding:clamp(24px,4vw,44px);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.st-cta h2{font-family:var(--hud);font-size:clamp(26px,3vw,40px);margin:0 0 6px;line-height:1.1}
+.st-cta p{color:var(--dim);margin:0}
+@media (max-width:980px){ .st-plans{grid-template-columns:minmax(0,1fr);max-width:560px} .st-more,.st-lists{grid-template-columns:minmax(0,1fr)} .st-who{min-height:0} }
+@media (max-width:640px){ .st-work{grid-template-columns:minmax(0,1fr)} .st-tabs{display:flex} .st-tabs button{flex:1;padding:10px 12px} .st-table td:last-child{white-space:normal} }
+@media (max-width:390px){ .nav nav{gap:9px;font-size:12px;letter-spacing:0} .nav-r{gap:10px} }
+
 @media (prefers-reduced-motion: reduce){
   html{scroll-behavior:auto}
   .grain,.roll .inner,.live i{animation:none}
@@ -478,6 +538,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <a class="brand" href="#/" aria-label="Milena Calasans, início" data-i18n-attr="aria-label:nav.home"><b class="full">MILENA<i class="sl">/</i>CALASANS</b><b class="short">MC<i class="sl">/</i></b></a>
     <nav aria-label="Seções" data-i18n-attr="aria-label:nav.aria">
       <a href="#/projetos" data-nav="projetos" data-i18n="nav.projetos">Projetos</a>
+      <a href="#/sites" data-nav="sites" data-i18n="nav.sites">Sites</a>
       <a href="#/sobre" data-nav="sobre" data-i18n="nav.sobre">Sobre mim</a>
       <a href="#/contato" data-nav="contato" data-i18n="nav.contato">Contato</a>
     </nav>
@@ -544,6 +605,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     </div>
   </section>
 </div>
+<div class="page" data-page="sites" hidden>
+  <section class="block" id="sites">
+    <div class="wrap" id="sitesRoot"></div>
+  </section>
+</div>
 <div class="page" data-page="sobre" hidden>
   <section class="block" id="protagonista">
     <div class="wrap">
@@ -601,7 +667,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
             <div class="item" data-i18n="cert3"><b>GCI World, ciência de dados</b><span>Matsuo-Iwasawa Lab, Universidade de Tóquio</span><small>em andamento, 2026</small></div>
           </div>
           <div class="col"><h3 data-i18n="aw.h">prêmios e participações</h3>
-            <div class="item award" data-i18n="aw10"><b>Vencedora global, imaGen Ventures 2026</b><span>Generation Unlimited (UNICEF)</span><small>2026 · <a class="item-link" href="https://www.generationunlimited.org/stories/imagen-ventures-global-winners-2026" target="_blank" rel="noopener">ver no site ↗</a></small></div>
+            <div class="item award" data-i18n="aw10"><b>Vencedora global, imaGen Ventures 2026</b><span>Projeto Raízes do Futuro · Generation Unlimited (UNICEF)</span><small>2026 · <a class="item-link" href="https://www.generationunlimited.org/stories/imagen-ventures-global-winners-2026" target="_blank" rel="noopener">ver no site ↗</a></small></div>
             <div class="item award" data-i18n="aw1"><b>1º lugar, UNICEF Youth Challenge Blockchain</b><span>Projeto Raízes do Futuro</span><small>ago 2026 · <a class="item-link" href="assets/certificados/unicef-youth-challenge-blockchain-2026.pdf" target="_blank" rel="noopener">ver certificado ↗</a></small></div>
             <div class="item award" data-i18n="aw2"><b>Embaixadora Estudantil Google 2026</b><span>Referência local em IA com o Google Gemini, 3 selos e 6 certificados</span><small>2026</small></div>
             <div class="item" data-i18n="aw11"><b>Mentora no Women4Women 2026</b><span>5ª edição do programa de mentorias da WorldWide Women in Tech, pela representatividade feminina em STEM</span><small>set–nov 2026 · <a class="item-link" href="assets/certificados/women4women-mentora-2026.pdf" target="_blank" rel="noopener">ver certificado ↗</a></small></div>
@@ -741,7 +807,7 @@ const S_PT={
   "t.awards":"1º lugar UNICEF Youth Challenge Blockchain 2026 | Google Student Ambassador 2026 | HCIA-AI Huawei",
   "t.email":"e-mail","t.phone":"telefone","t.sudo":"permissão negada: aqui quem decide são as pessoas.",
   "ct.copy":"Copiar","ct.copied":"Copiado","ct.copiedMsg":"copiado: ","ct.copyFail":"não deu para copiar automaticamente: ",
-  "title.home":"Milena Calasans | Portfólio","title.projetos":"Projetos | Milena Calasans","title.sobre":"Sobre mim | Milena Calasans","title.contato":"Contato | Milena Calasans",
+  "title.home":"Milena Calasans | Portfólio","title.projetos":"Projetos | Milena Calasans","title.sobre":"Sobre mim | Milena Calasans","title.contato":"Contato | Milena Calasans","title.sites":"Sites | Milena Calasans",
   "meta.desc":"Portfólio de Milena Calasans: IA, automação de processos e blockchain."
 };
 const u=k=>{ const s=L().s; return s&&s[k]!==undefined?s[k]:S_PT[k]; };
@@ -1300,8 +1366,58 @@ document.querySelectorAll(".ct-copy").forEach(b=>b.addEventListener("click",asyn
   catch(e){ t.textContent=u("ct.copyFail")+v; }
 }));
 
+/* ======== sites ======== */
+let stTab=0;
+function renderSites(){
+  const root=document.getElementById("sitesRoot"), D=(window.SITES||{})[LANG]||window.SITES.pt;
+  const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const wa=m=>"https://wa.me/5571999655820?text="+encodeURIComponent(m);
+  const line=D.lines[stTab];
+  root.innerHTML=`
+  <p class="path">~/milena/<b>${esc(D.path)}</b></p>
+  <div class="sec-head"><div><h2>${esc(D.h)}</h2></div><p>${esc(D.intro)}</p></div>
+  <h3 class="st-h">${esc(D.workH)}</h3>
+  <div class="st-work">${D.work.map(w=>`
+    <a class="st-card" href="${w.url}" target="_blank" rel="noopener">
+      <div class="st-bar" aria-hidden="true"><i></i><i></i><i></i><span>${esc(w.host)}</span></div>
+      <div class="st-shot"><img src="${w.img}" alt="${esc(D.shotAlt)}: ${esc(w.name)}" loading="lazy" width="1440" height="900"></div>
+      <div class="st-info"><span class="st-tag">${esc(w.tag)}</span><h3>${esc(w.name)}</h3><p>${esc(w.desc)}</p><span class="st-go">${esc(D.visit)} ↗</span></div>
+    </a>`).join("")}</div>
+  <div class="sec-head" style="margin-bottom:18px"><div><h2>${esc(D.pkgH)}</h2></div><p>${esc(D.pkgP)}</p></div>
+  <div class="st-tabs" role="tablist" aria-label="${esc(D.tabsAria)}">${D.tabs.map((t,i)=>`<button type="button" role="tab" id="stTab${i}" aria-controls="stPanel" aria-selected="${i===stTab}" tabindex="${i===stTab?0:-1}" data-st="${i}">${esc(t)}</button>`).join("")}</div>
+  <div id="stPanel" role="tabpanel" aria-labelledby="stTab${stTab}">
+    ${line.lead?`<p class="st-lead">${esc(line.lead)}</p>`:""}
+    <div class="st-plans">${line.plans.map(p=>`
+      <article class="st-plan">
+        <h3>${esc(p.name)}</h3><p class="st-who">${esc(p.who)}</p>
+        <p class="st-price">${esc(p.price)}</p>
+        <dl>${line.labels.map((l,i)=>`<div><dt>${esc(l)}</dt><dd>${esc(p.vals[i])}</dd></div>`).join("")}</dl>
+        <a class="btn" href="${wa(D.waMsg.replace("{p}",p.name))}" target="_blank" rel="noopener">${esc(D.want)}</a>
+      </article>`).join("")}</div>
+    ${line.foot?`<p class="st-foot">${line.foot}</p>`:""}
+  </div>
+  <div class="st-more">
+    <div><h3 class="st-h">${esc(D.addH)}</h3>
+      <table class="st-table"><thead><tr><th scope="col">${esc(D.addCols[0])}</th><th scope="col">${esc(D.addCols[1])}</th></tr></thead>
+      <tbody>${D.adds.map(([a,b])=>`<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join("")}</tbody></table></div>
+    <div><h3 class="st-h">${esc(D.careH)}</h3>
+      <div class="st-care">${D.care.map(c=>`<div><b>${esc(c.name)}</b><strong>${esc(c.price)}<small>${esc(D.month)}</small></strong><span>${esc(c.inc)}</span></div>`).join("")}</div>
+      <p class="st-note">${esc(D.careP)}</p></div>
+  </div>
+  <div class="st-lists">
+    <div><h3 class="st-h">${esc(D.outH)}</h3><ul>${D.out.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
+    <div><h3 class="st-h">${esc(D.payH)}</h3><ul>${D.pay.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
+  </div>
+  <div class="st-cta"><div><h2>${esc(D.ctaH)}</h2><p>${esc(D.ctaP)}</p></div><a class="btn play" href="${wa(D.ctaMsg)}" target="_blank" rel="noopener">${esc(D.ctaBtn)}</a></div>`;
+  const tabs=[...root.querySelectorAll("[data-st]")];
+  tabs.forEach(b=>{
+    b.addEventListener("click",()=>{ stTab=+b.dataset.st; renderSites(); document.getElementById("stTab"+stTab).focus(); });
+    b.addEventListener("keydown",e=>{ if(e.key==="ArrowRight"||e.key==="ArrowLeft"){ e.preventDefault(); stTab=(stTab+(e.key==="ArrowRight"?1:-1)+tabs.length)%tabs.length; renderSites(); document.getElementById("stTab"+stTab).focus(); } });
+  });
+}
+
 /* ======== router ======== */
-const PAGES=["home","projetos","sobre","contato"];
+const PAGES=["home","projetos","sites","sobre","contato"];
 function curRoute(){ const r=(location.hash.replace(/^#\/?/,"")||"home").split("/")[0]; return PAGES.includes(r)?r:"home"; }
 function route(){
   const r=curRoute();
@@ -1322,7 +1438,7 @@ addEventListener("scroll",()=>nav.classList.toggle("solid",scrollY>40 || documen
 
 /* ======== troca de idioma ======== */
 function renderAll(){
-  applyStatic(); renderShelves(); renderXp(); renderSkills(); renderOffline(); renderEditor(); renderHints();
+  applyStatic(); renderSites(); renderShelves(); renderXp(); renderSkills(); renderOffline(); renderEditor(); renderHints();
   if(termOut.children.length===1) termOut.firstChild.textContent=u("t.intro");
   document.title=u("title."+curRoute());
 }
