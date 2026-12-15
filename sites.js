@@ -25,7 +25,7 @@ window.SITES = (function(){
        ]}
     ],
     addH:"Adicionais", addCols:["Item","Preço"],
-    adds:[["Página extra","R$ 300 por página"],["Textos do site (copy)","R$ 500 a R$ 1.200"],["Logo e identidade visual simples","a partir de R$ 700"],["Versão em outro idioma","40% do valor do site"],["Configuração de e-mail profissional (@empresa)","R$ 150"],["Integração com CRM que você já usa (HubSpot, RD Station, Pipedrive)","R$ 600 a R$ 1.200"],["Integração com WhatsApp (envio automático)","a partir de R$ 800 + custo da API"],["Migração de site antigo","a partir de R$ 500"],["Rodada extra de ajustes","R$ 200"]],
+    adds:[["Página extra","R$ 300 por página"],["Textos do site (copy)","R$ 500 a R$ 1.200"],["Versão em outro idioma","40% do valor do site"],["Configuração de e-mail profissional (@empresa)","R$ 150"],["Integração com CRM que você já usa (HubSpot, RD Station, Pipedrive)","R$ 600 a R$ 1.200"],["Integração com WhatsApp (envio automático)","a partir de R$ 800 + custo da API"],["Migração de site antigo","a partir de R$ 500"],["Rodada extra de ajustes","R$ 200"]],
     careH:"Manutenção mensal", careP:"Horas que não forem usadas no mês não acumulam.", month:"/mês",
     care:[{name:"Site Cuidado", price:"R$ 150", inc:"Atualizações, backup, segurança, monitoramento e até 1 h de alterações"},{name:"Site + CRM", price:"R$ 350", inc:"Tudo do anterior + ajustes no funil e nas automações, até 3 h"},{name:"Evolução", price:"R$ 650", inc:"Até 8 h por mês para novas páginas, automações e relatórios"}],
     outH:"Não está incluso (custo do cliente)",
@@ -54,7 +54,7 @@ window.SITES = (function(){
        ]}
     ],
     addH:"Add-ons", addCols:["Item","Price"],
-    adds:[["Extra page","R$ 300 per page"],["Website copy","R$ 500 to R$ 1,200"],["Simple logo and visual identity","from R$ 700"],["Version in another language","40% of the website price"],["Professional email setup (@company)","R$ 150"],["Integration with the CRM you already use (HubSpot, RD Station, Pipedrive)","R$ 600 to R$ 1,200"],["WhatsApp integration (automatic messages)","from R$ 800 + API cost"],["Migration from an old website","from R$ 500"],["Extra revision round","R$ 200"]],
+    adds:[["Extra page","R$ 300 per page"],["Website copy","R$ 500 to R$ 1,200"],["Version in another language","40% of the website price"],["Professional email setup (@company)","R$ 150"],["Integration with the CRM you already use (HubSpot, RD Station, Pipedrive)","R$ 600 to R$ 1,200"],["WhatsApp integration (automatic messages)","from R$ 800 + API cost"],["Migration from an old website","from R$ 500"],["Extra revision round","R$ 200"]],
     careH:"Monthly maintenance", careP:"Unused hours do not roll over to the next month.", month:"/month",
     care:[{name:"Site Care", price:"R$ 150", inc:"Updates, backup, security, monitoring and up to 1 h of changes"},{name:"Site + CRM", price:"R$ 350", inc:"Everything above + funnel and automation tweaks, up to 3 h"},{name:"Growth", price:"R$ 650", inc:"Up to 8 h a month for new pages, automations and reports"}],
     outH:"Not included (client costs)",
@@ -83,7 +83,7 @@ window.SITES = (function(){
        ]}
     ],
     addH:"Adicionales", addCols:["Ítem","Precio"],
-    adds:[["Página extra","R$ 300 por página"],["Textos del sitio (copy)","R$ 500 a R$ 1.200"],["Logo e identidad visual simple","desde R$ 700"],["Versión en otro idioma","40% del valor del sitio"],["Configuración de correo profesional (@empresa)","R$ 150"],["Integración con el CRM que ya usas (HubSpot, RD Station, Pipedrive)","R$ 600 a R$ 1.200"],["Integración con WhatsApp (envío automático)","desde R$ 800 + costo de la API"],["Migración de un sitio antiguo","desde R$ 500"],["Ronda extra de ajustes","R$ 200"]],
+    adds:[["Página extra","R$ 300 por página"],["Textos del sitio (copy)","R$ 500 a R$ 1.200"],["Versión en otro idioma","40% del valor del sitio"],["Configuración de correo profesional (@empresa)","R$ 150"],["Integración con el CRM que ya usas (HubSpot, RD Station, Pipedrive)","R$ 600 a R$ 1.200"],["Integración con WhatsApp (envío automático)","desde R$ 800 + costo de la API"],["Migración de un sitio antiguo","desde R$ 500"],["Ronda extra de ajustes","R$ 200"]],
     careH:"Mantenimiento mensual", careP:"Las horas que no se usen en el mes no se acumulan.", month:"/mes",
     care:[{name:"Sitio Cuidado", price:"R$ 150", inc:"Actualizaciones, respaldo, seguridad, monitoreo y hasta 1 h de cambios"},{name:"Sitio + CRM", price:"R$ 350", inc:"Todo lo anterior + ajustes en el embudo y las automatizaciones, hasta 3 h"},{name:"Evolución", price:"R$ 650", inc:"Hasta 8 h al mes para nuevas páginas, automatizaciones e informes"}],
     outH:"No incluido (costo del cliente)",
