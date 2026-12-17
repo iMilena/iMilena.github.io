@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Poppins:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
-<script src="i18n.js?v=20261217"></script>
+<script src="i18n.js?v=20261217b"></script>
 <script src="sites.js?v=20261215"></script>
 <style>
 :root{
@@ -161,14 +161,27 @@ section.block{padding:110px 0;position:relative}
 .focus{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
 .focus span{font-family:var(--mono);font-size:13px;padding:6px 12px;border:1px solid var(--line-2);color:var(--ink)}
 .focus span::before{content:"#";color:var(--hope);margin-right:2px}
-.facts{border:1px solid var(--line-2);background:linear-gradient(180deg,var(--panel),var(--deep))}
-.facts dl{margin:0;padding:6px 22px}
-.facts dl div{padding:14px 0;border-bottom:1px solid var(--line)}
-.facts dl div:last-child{border-bottom:0}
-.facts dt{font-family:var(--mono);font-size:12px;color:var(--faint);margin-bottom:4px}
-.facts dd{margin:0;font-size:16px}
-.facts .cta{display:flex;gap:8px;padding:0 22px 22px;flex-wrap:wrap}
-.facts .cta a{flex:1;justify-content:center;padding:11px 14px;font-size:14px}
+.facts{border:1px solid var(--line-2);background:var(--deep)}
+.facts dl{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.facts dl div{grid-column:1/-1;padding:18px 24px;border-bottom:1px solid var(--line)}
+.facts dl .f-half{grid-column:auto}
+.facts dl .f-half + .f-half{border-left:1px solid var(--line)}
+.facts dl .f-now{background:var(--panel);padding:22px 24px 24px}
+.facts dt{font-size:14px;line-height:1.4;color:var(--dim);margin-bottom:8px}
+.facts dt::first-letter{text-transform:uppercase}
+.facts dd{margin:0;font-size:16px;line-height:1.4}
+.facts em{font-style:normal;color:var(--dim);font-size:15px}
+.facts b{font-weight:500}
+.facts .fr{display:block}
+.facts .fr + .fr{margin-top:10px}
+.facts .fr b,.facts .fr em{display:block}
+.facts .f-now .fr + .fr{margin-top:16px}
+.facts .f-now b{font-family:var(--hud);font-weight:700;font-size:23px;line-height:1.15;margin-bottom:3px}
+.facts .fl{display:grid;grid-template-columns:minmax(0,1fr) 66px 102px;gap:12px;align-items:center;padding:3px 0}
+.facts .lv{height:6px;background:linear-gradient(90deg,var(--hope) var(--w),var(--line-2) 0);-webkit-mask:repeating-linear-gradient(90deg,#000 0 20px,transparent 20px 23px);mask:repeating-linear-gradient(90deg,#000 0 20px,transparent 20px 23px)}
+.facts .l1{--w:21px}.facts .l2{--w:44px}.facts .l3{--w:100%}
+.facts .cta{display:flex;gap:10px;padding:20px 24px 24px;flex-wrap:wrap}
+.facts .cta a{flex:1;justify-content:center;padding:12px 14px;font-size:15px}
 
 .about-sec{margin-top:110px}
 .about-sec .ttl{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:26px;border-bottom:1px solid var(--line);padding-bottom:18px}
@@ -621,11 +634,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         </div>
         <aside class="facts" aria-label="Resumo" data-i18n-attr="aria-label:sobre.facts">
           <dl>
-            <div><dt data-i18n="fact.base">base</dt><dd>Salvador, Bahia</dd></div>
-            <div><dt data-i18n="fact.mode">modalidade</dt><dd data-i18n="fact.mode.v">Remoto e híbrido</dd></div>
-            <div><dt data-i18n="fact.now">atuação atual</dt><dd data-i18n="fact.now.v">Grupo Rede+ e Quantum Cert</dd></div>
-            <div><dt data-i18n="fact.edu">formação</dt><dd data-i18n="fact.edu.v">Eng. da Computação (em curso) e técnica em Mecatrônica</dd></div>
-            <div><dt data-i18n="fact.langs">idiomas</dt><dd data-i18n="fact.langs.v">Português nativo, inglês intermediário, espanhol básico</dd></div>
+            <div class="f-now"><dt data-i18n="fact.now">atuação atual</dt><dd data-i18n="fact.now.v"><span class="fr"><b>Grupo Rede+</b><em>Analista de Inteligência de Processos e IA</em></span><span class="fr"><b>Quantum Cert</b><em>Head of Blockchain</em></span></dd></div>
+            <div class="f-half"><dt data-i18n="fact.base">base</dt><dd>Salvador, Bahia</dd></div>
+            <div class="f-half"><dt data-i18n="fact.mode">modalidade</dt><dd data-i18n="fact.mode.v">Remoto e híbrido</dd></div>
+            <div><dt data-i18n="fact.edu">formação</dt><dd data-i18n="fact.edu.v"><span class="fr"><b>Engenharia da Computação</b><em>em curso</em></span><span class="fr"><b>Técnica em Mecatrônica</b><em>concluído em 2023</em></span></dd></div>
+            <div><dt data-i18n="fact.langs">idiomas</dt><dd data-i18n="fact.langs.v"><span class="fl"><b>Português</b><i class="lv l3" aria-hidden="true"></i><em>nativo</em></span><span class="fl"><b>Inglês</b><i class="lv l2" aria-hidden="true"></i><em>intermediário</em></span><span class="fl"><b>Espanhol</b><i class="lv l1" aria-hidden="true"></i><em>básico</em></span></dd></div>
           </dl>
           <div class="cta">
             <a class="btn play" href="https://www.linkedin.com/in/milenacalasans/" target="_blank" rel="noopener">LinkedIn</a>
